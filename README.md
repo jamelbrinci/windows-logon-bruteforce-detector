@@ -32,7 +32,7 @@ turn raw authentication events into a short, prioritised alert report.
    targeted accounts.
 
 Technical accounts are ignored: SYSTEM / Système, LOCAL SERVICE / SERVICE LOCAL,
-NETWORK SERVICE / SERVICE RÉSEAU, machine accounts ending with `$`, DWM-*, UMFD-*.
+NETWORK SERVICE / SERVICE RÉSEAU, machine accounts ending with `$`, `DWM-*`, `UMFD-*`.
 Standard library only, so it runs on a modest laptop.
 
 ## Usage
