@@ -1,0 +1,5 @@
+events.csv
+report.md
+*.evtx
+*.log
+__pycache__/
